@@ -1,0 +1,20 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "deny": [
+      "Read(./node_modules/**)",
+      "Read(./dist/**)",
+      "Read(./build/**)",
+      "Read(./.next/**)",
+      "Read(./coverage/**)",
+      "Read(./**/__pycache__/**)",
+      "Read(./.venv/**)",
+      "Read(./**/*.log)",
+      "Read(./package-lock.json)",
+      "Read(./yarn.lock)",
+      "Read(./pnpm-lock.yaml)",
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}

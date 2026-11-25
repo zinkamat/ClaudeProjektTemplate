@@ -1,0 +1,26 @@
+# Projekt: <NAME – beim Start ausfüllen>
+
+<!-- Platzhalter werden vom Skill /init-projekt ausgefüllt. Diese Datei kurz halten (< 60 Zeilen). -->
+
+## Zweck
+<1–2 Sätze: Was macht das Projekt?>
+
+## Stack & Befehle
+- Stack: <Sprache/Framework>
+- Build: `<befehl>`
+- Test: `<befehl>`
+- Lint: `<befehl>`
+
+## Struktur
+<5–10 Zeilen: wichtigste Ordner und was darin liegt>
+
+## Arbeitsregeln (Token sparen)
+- Antworte immer auf Deutsch, kurz und direkt. Keine Zusammenfassung der eigenen Arbeit am Ende.
+- Erst planen, bei Unklarheit nachfragen statt raten. Größere Änderungen vorher kurz abstimmen.
+- Gezielt lesen: erst Grep/Glob, dann nur die relevanten Zeilen. Keine ganzen Dateien ohne Grund.
+- Änderungen als Edits, Dateien nicht komplett neu schreiben.
+- Lange Ausgaben filtern (`| head`, `| tail`, `grep`). Logs nie komplett einlesen.
+- Dateien klein halten (< ca. 300 Zeilen); bei Überschreitung vor dem Erweitern aufteilen.
+- Nichts installieren oder Abhängigkeiten ändern ohne Rückfrage.
+- Detailwissen steht in `docs/`. Nur bei Bedarf lesen, nicht vorsorglich.
+- Neues dauerhaftes Wissen (Entscheidungen, Architektur) in `docs/` ablegen, nicht hier.
