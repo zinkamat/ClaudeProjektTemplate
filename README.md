@@ -2,6 +2,10 @@
 
 Stack-neutrales Template mit Voreinstellungen, die den Token-Verbrauch in Claude Code niedrig halten.
 
+## Vorbereitung: Lastenheft (empfohlen)
+Im normalen Claude-Chat erstellen, nicht in Claude Code (dort ist jeder Turn deutlich teurer).
+Vorlage und Startprompt: `vorlagen/lastenheft-vorlage.md`, `vorlagen/lastenheft-chat-prompt.md`.
+
 ## Verwendung
 1. Auf GitHub: **Use this template → Create a new repository** (privat).
 2. Neues Repo in der Claude-App auswählen und Session starten.
