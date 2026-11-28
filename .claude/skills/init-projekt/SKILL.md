@@ -21,8 +21,9 @@ Nichts erkunden, nichts installieren, keine Dateien außer den unten genannten a
    - Jedes Paket ist in **einer Session** umsetzbar (Richtwert: wenige Dateien, max. ca. 5 Anforderungen). Lieber mehr kleine Pakete.
    - Offene Punkte aus dem Lastenheft als Paket dort einplanen, wo sie geklärt werden müssen.
    - Keine Wiederholung der Anforderungstexte, nur IDs.
-7. Passe `.claude/settings.json` nur an, wenn der Stack es zwingend verlangt (z. B. `target/` bei Rust).
-8. Antworte mit höchstens 5 Zeilen: was eingetragen wurde, Anzahl Etappen/Pakete, was offen ist, erstes Paket.
+7. Fehlt im Lastenheft der Abschnitt "Änderungen", hänge ihn am Ende an: Tabelle `| Version | Datum | Paket | Änderung | Grund |` mit einer Zeile für die aktuelle Version ("Ausgangsstand"). Sonst das Lastenheft nicht ändern.
+8. Passe `.claude/settings.json` nur an, wenn der Stack es zwingend verlangt (z. B. `target/` bei Rust).
+9. Antworte mit höchstens 5 Zeilen: was eingetragen wurde, Anzahl Etappen/Pakete, was offen ist, erstes Paket.
 
 ## Weg B: ohne Lastenheft
 

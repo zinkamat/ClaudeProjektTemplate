@@ -24,5 +24,6 @@
 - Nichts installieren oder Abhängigkeiten ändern ohne Rückfrage.
 - Detailwissen steht in `docs/`. Nur bei Bedarf lesen, nicht vorsorglich.
 - `docs/lastenheft.md` nie komplett lesen, nur gezielt nach IDs oder Abschnitten (Grep).
+- Lastenheft bleibt aktuell: Weicht eine Entscheidung davon ab, nach meinem Okay im Lastenheft nachziehen, Version erhöhen und im Abschnitt "Änderungen" vermerken (Version, Datum, Paket, Änderung, Grund).
 - Arbeit läuft über `docs/umsetzungsplan.md`: ein Paket pro Session, danach abhaken. Ohne Auftrag kein nächstes Paket beginnen.
 - Neues dauerhaftes Wissen (Entscheidungen, Architektur) in `docs/` ablegen, nicht hier.
