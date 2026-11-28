@@ -23,4 +23,6 @@
 - Dateien klein halten (< ca. 300 Zeilen); bei Überschreitung vor dem Erweitern aufteilen.
 - Nichts installieren oder Abhängigkeiten ändern ohne Rückfrage.
 - Detailwissen steht in `docs/`. Nur bei Bedarf lesen, nicht vorsorglich.
+- `docs/lastenheft.md` nie komplett lesen, nur gezielt nach IDs oder Abschnitten (Grep).
+- Arbeit läuft über `docs/umsetzungsplan.md`: ein Paket pro Session, danach abhaken. Ohne Auftrag kein nächstes Paket beginnen.
 - Neues dauerhaftes Wissen (Entscheidungen, Architektur) in `docs/` ablegen, nicht hier.

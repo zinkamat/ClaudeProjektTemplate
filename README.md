@@ -9,7 +9,8 @@ Vorlage und Regeln liegen im Repo `zinkamat/Lastenheft`. Fertiges Lastenheft als
 ## Verwendung
 1. Auf GitHub: **Use this template → Create a new repository** (privat).
 2. Neues Repo in der Claude-App auswählen und Session starten.
-3. Als erste Nachricht: `/init-projekt`. Das füllt `CLAUDE.md` aus.
+3. Als erste Nachricht: `/init-projekt`. Das füllt `CLAUDE.md` aus und erstellt aus `docs/lastenheft.md` (falls vorhanden) `docs/umsetzungsplan.md`.
+   Danach pro Session: "Setze P<n> aus dem Umsetzungsplan um."
 4. Diese README durch eine projekteigene ersetzen.
 
 ## Inhalt

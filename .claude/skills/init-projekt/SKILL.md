@@ -1,15 +1,32 @@
 ---
 name: init-projekt
-description: Richtet ein neues Projekt aus dem Template ein. Füllt die Platzhalter in CLAUDE.md aus. Nur beim ersten Start oder auf Aufforderung nutzen.
+description: Richtet ein neues Projekt aus dem Template ein. Füllt CLAUDE.md aus und erstellt aus docs/lastenheft.md (falls vorhanden) einen Umsetzungsplan. Nur beim ersten Start oder auf Aufforderung nutzen.
 ---
 
 # Projekt einrichten (möglichst wenige Turns)
 
-Ziel: fertig in 2 Turns. Nichts erkunden, nichts installieren, keine Zusatzdateien anlegen.
+Nichts erkunden, nichts installieren, keine Dateien außer den unten genannten anlegen.
 
-1. Lies nur `CLAUDE.md`. Enthält sie keine Platzhalter in spitzen Klammern (`<...>`) mehr: abbrechen und das melden.
-2. Hat der Nutzer Name, Zweck und Stack schon in seiner Nachricht genannt, überspringe die Fragen. Sonst stelle **alle fehlenden Fragen in einer einzigen Nachricht** (Name, Zweck in 1–2 Sätzen, Stack; bei unbekanntem Stack einen Vorschlag mitgeben) und warte auf die Antwort.
-3. Ist das Repo leer (nur Template-Dateien): keine Code-Erkundung. Gibt es Code, lies ausschließlich Manifest-Dateien (`package.json`, `pyproject.toml`, `go.mod`, `Cargo.toml` o. Ä.), keine Quelldateien.
-4. Fülle `CLAUDE.md` in **einem einzigen Edit** aus: Name, Zweck, Stack, Build-/Test-/Lint-Befehle (nur wenn bekannt, sonst "noch offen"), Struktur in max. 5 Zeilen. Die Datei bleibt unter 60 Zeilen.
-5. Passe `.claude/settings.json` nur an, wenn der Stack es zwingend verlangt (z. B. `target/` bei Rust).
-6. Antworte mit höchstens 3 Zeilen: was eingetragen wurde, was noch offen ist.
+1. Lies `CLAUDE.md`. Enthält sie keine Platzhalter in spitzen Klammern (`<...>`) mehr: abbrechen und das melden.
+2. Prüfe, ob `docs/lastenheft.md` existiert. Dann **Weg A**, sonst **Weg B**.
+
+## Weg A: mit Lastenheft
+
+3. Lies `docs/lastenheft.md` einmal vollständig. Das ist die einzige Gelegenheit, es komplett zu lesen.
+4. Sammle echte Lücken (z. B. Stack "Vorschlag gewünscht", fehlende Test-Werkzeuge). Gibt es welche: **alle in einer Nachricht** fragen, je mit Vorschlag, und auf die Antwort warten. Sonst direkt weiter.
+5. Fülle `CLAUDE.md` in **einem Edit** aus: Name, Zweck (1–2 Sätze), Stack, Build-/Test-/Lint-Befehle (unbekannt = "noch offen"), geplante Struktur in max. 5 Zeilen. Unter 60 Zeilen bleiben.
+6. Lege `docs/umsetzungsplan.md` an:
+   - Je Etappe aus dem Lastenheft ein Abschnitt mit dem Abnahmekriterium ("Fertig, wenn T…").
+   - Darin Arbeitspakete als Checkboxen: `- [ ] P<n>: <Titel> – <Anforderungs-IDs>`.
+   - Jedes Paket ist in **einer Session** umsetzbar (Richtwert: wenige Dateien, max. ca. 5 Anforderungen). Lieber mehr kleine Pakete.
+   - Offene Punkte aus dem Lastenheft als Paket dort einplanen, wo sie geklärt werden müssen.
+   - Keine Wiederholung der Anforderungstexte, nur IDs.
+7. Passe `.claude/settings.json` nur an, wenn der Stack es zwingend verlangt (z. B. `target/` bei Rust).
+8. Antworte mit höchstens 5 Zeilen: was eingetragen wurde, Anzahl Etappen/Pakete, was offen ist, erstes Paket.
+
+## Weg B: ohne Lastenheft
+
+3. Hat der Nutzer Name, Zweck und Stack schon genannt, überspringe die Fragen. Sonst **alle fehlenden Fragen in einer Nachricht** (bei unbekanntem Stack mit Vorschlag) und auf die Antwort warten.
+4. Gibt es schon Code, lies ausschließlich Manifest-Dateien (`package.json`, `pyproject.toml`, `go.mod`, `Cargo.toml` o. Ä.).
+5. Fülle `CLAUDE.md` in **einem Edit** aus wie in Weg A, Schritt 5.
+6. Antworte mit höchstens 3 Zeilen.
