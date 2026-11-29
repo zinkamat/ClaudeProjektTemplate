@@ -28,4 +28,5 @@
 - Arbeit läuft über `docs/umsetzungsplan.md`: ein Paket pro Session, danach abhaken. Ohne Auftrag kein nächstes Paket beginnen.
 - Neues dauerhaftes Wissen in `docs/architektur.md` ablegen, nicht hier. Regeln im Kopf dieser Datei beachten (kurze Einträge, Stand überschreiben, ab 15 KB aufteilen).
 - Diese Datei bleibt unter 60 Zeilen; Struktur ohne Dateilisten.
+- Projektwissen gehört ins Repo (kurze Regeln hierher, Details nach `docs/`), nicht ins Gedächtnis. Gedächtnis nur für persönliche Vorlieben, die nicht ins Repo gehören; nichts doppelt ablegen.
 - Gebaute/eingecheckte Bundles (z. B. gebündeltes JS/HTML) nie lesen oder greppen; in `.claude/settings.json` sperren.
