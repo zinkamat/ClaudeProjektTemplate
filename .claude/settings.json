@@ -2,19 +2,22 @@
   "model": "sonnet",
   "permissions": {
     "deny": [
-      "Read(./node_modules/**)",
-      "Read(./dist/**)",
-      "Read(./build/**)",
-      "Read(./.next/**)",
-      "Read(./coverage/**)",
+      "Read(./**/node_modules/**)",
+      "Read(./**/dist/**)",
+      "Read(./**/build/**)",
+      "Read(./**/.next/**)",
+      "Read(./**/coverage/**)",
       "Read(./**/__pycache__/**)",
-      "Read(./.venv/**)",
+      "Read(./**/.venv/**)",
       "Read(./**/*.log)",
-      "Read(./package-lock.json)",
-      "Read(./yarn.lock)",
-      "Read(./pnpm-lock.yaml)",
-      "Read(./.env)",
-      "Read(./.env.*)"
+      "Read(./**/*.min.js)",
+      "Read(./**/*.map)",
+      "Read(./**/package-lock.json)",
+      "Read(./**/yarn.lock)",
+      "Read(./**/pnpm-lock.yaml)",
+      "Read(./**/poetry.lock)",
+      "Read(./**/.env)",
+      "Read(./**/.env.*)"
     ]
   }
 }

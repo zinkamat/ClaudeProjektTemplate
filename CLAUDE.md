@@ -12,7 +12,7 @@
 - Lint: `<befehl>`
 
 ## Struktur
-<5–10 Zeilen: wichtigste Ordner und was darin liegt>
+<max. 10 Zeilen: nur Ordner und ihr Zweck, keine Dateilisten (dafür Glob)>
 
 ## Arbeitsregeln (Token sparen)
 - Antworte immer auf Deutsch, kurz und direkt. Keine Zusammenfassung der eigenen Arbeit am Ende.
@@ -26,4 +26,6 @@
 - `docs/lastenheft.md` nie komplett lesen, nur gezielt nach IDs oder Abschnitten (Grep).
 - Lastenheft bleibt aktuell: Weicht eine Entscheidung davon ab, nach meinem Okay im Lastenheft nachziehen, Version erhöhen und im Abschnitt "Änderungen" vermerken (Version, Datum, Paket, Änderung, Grund).
 - Arbeit läuft über `docs/umsetzungsplan.md`: ein Paket pro Session, danach abhaken. Ohne Auftrag kein nächstes Paket beginnen.
-- Neues dauerhaftes Wissen (Entscheidungen, Architektur) in `docs/` ablegen, nicht hier.
+- Neues dauerhaftes Wissen in `docs/architektur.md` ablegen, nicht hier. Regeln im Kopf dieser Datei beachten (kurze Einträge, Stand überschreiben, ab 15 KB aufteilen).
+- Diese Datei bleibt unter 60 Zeilen; Struktur ohne Dateilisten.
+- Gebaute/eingecheckte Bundles (z. B. gebündeltes JS/HTML) nie lesen oder greppen; in `.claude/settings.json` sperren.
